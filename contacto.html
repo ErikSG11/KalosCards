@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | KalosCards</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <a href="index.html" class="logo-link">
+            <img src="img/LOGO.jpg" alt="KalosCards Logo">
+        </a>
+
+        <nav class="nav-principal">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="faq.html">Preguntas Frecuentes</a>
+            <a href="contacto.html" class="activo">Contacto</a>
+            <a href="politicas.html">Políticas</a>
+        </nav>
+
+        <div class="header-acciones">
+            <form action="catalogo.html" class="buscador-mini">
+                <input type="text" name="q" placeholder="Buscar carta o expansión...">
+                <button type="submit">Buscar</button>
+            </form>
+            <a href="registro.html" class="btn-cuenta">Cuenta</a>
+            <a href="carrito.html" class="btn-carrito">Carrito (3)</a>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="encabezado-seccion">
+            <h1>CONTÁCTANOS - KALOSCARDS</h1>
+            <p>¿Tienes dudas sobre alguna carta individual, preventa o seguimiento de envío? Escríbenos y te responderemos a la brevedad.</p>
+        </section>
+
+        <div class="layout-dos-columnas">
+            <!-- COLUMNA IZQUIERDA: FORMULARIO -->
+            <section class="caja-blanca">
+                <h2>FORMULARIO DE CONTACTO</h2>
+                <form>
+                    <div class="campo-form">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" placeholder="Ej. Ash Ketchum" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" placeholder="entrenador@correo.com" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="telefono">Teléfono / WhatsApp:</label>
+                        <input type="tel" id="telefono" placeholder="55 0000 0000">
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="asunto">Asunto:</label>
+                        <select id="asunto">
+                            <option>Consulta sobre cartas individuales</option>
+                            <option>Información de producto sellado / preventas</option>
+                            <option>Seguimiento de pedido</option>
+                            <option>Otro motivo</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" rows="5" placeholder="Escribe aquí tu mensaje o consulta..." required></textarea>
+                    </div>
+
+                    <div style="display: flex; gap: 10px;">
+                        <button type="submit" class="btn-primario">ENVIAR MENSAJE</button>
+                        <button type="reset" class="btn-borde">Limpiar</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- COLUMNA DERECHA: INFORMACIÓN DIRECTA -->
+            <aside>
+                <div class="info-contacto-card">
+                    <h4>TELÉFONO Y WHATSAPP</h4>
+                    <p><strong>+52 (55) 1234-5678</strong></p>
+                    <small>Horario de atención: Lunes a Sábado de 10:00 a 19:00 hrs.</small>
+                </div>
+
+                <div class="info-contacto-card">
+                    <h4>CORREO ELECTRÓNICO</h4>
+                    <p>soporte@kaloscards.mx</p>
+                    <p>ventas@kaloscards.mx</p>
+                </div>
+
+                <div class="info-contacto-card">
+                    <h4>REDES SOCIALES</h4>
+                    <p style="margin-bottom: 10px;">Síguenos para enterarte de nuevas expansiones y torneos locales:</p>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="#" class="btn-secundario">Facebook: /KalosCardsMX</a>
+                        <a href="#" class="btn-borde">Instagram: @kaloscards.mx</a>
+                    </div>
+                </div>
+
+                <div class="info-contacto-card">
+                    <h4>UBICACIÓN Y PUNTO DE ENTREGA</h4>
+                    <p>Ecatepec de Morelos, Estado de México</p>
+                    <div class="mapa-placeholder">
+                        [ MAPA DE UBICACIÓN / PUNTO DE ENTREGA ECATEPEC ]
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="grid-footer">
+            <div>
+                <h4>KALOSCARDS</h4>
+                <p>Tu tienda especializada en Pokémon Trading Card Game en México. Autenticidad garantizada y envíos protegidos a todo el país.</p>
+            </div>
+            <div>
+                <h4>ENLACES RÁPIDOS</h4>
+                <ul>
+                    <li><a href="catalogo.html">Catálogo Completo</a></li>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="faq.html">Preguntas Frecuentes</a></li>
+                    <li><a href="contacto.html">Contacto y Soporte</a></li>
+                    <li><a href="politicas.html">Políticas y Condiciones</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>SÍGUENOS Y CONTACTO</h4>
+                <p>Facebook: /KalosCardsMX</p>
+                <p>Instagram: @kaloscards.mx</p>
+                <p>Correo: soporte@kaloscards.mx</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 KalosCards - Todos los derechos reservados.
+        </div>
+    </footer>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

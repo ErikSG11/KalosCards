@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras | KalosCards</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <a href="index.html" class="logo-link">
+            <img src="img/LOGO.jpg" alt="KalosCards Logo">
+        </a>
+
+        <nav class="nav-principal">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="faq.html">Preguntas Frecuentes</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="politicas.html">Políticas</a>
+        </nav>
+
+        <div class="header-acciones">
+            <form action="catalogo.html" class="buscador-mini">
+                <input type="text" name="q" placeholder="Buscar carta o expansión...">
+                <button type="submit">Buscar</button>
+            </form>
+            <a href="registro.html" class="btn-cuenta">Cuenta</a>
+            <a href="carrito.html" class="btn-carrito">Carrito (3)</a>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="encabezado-seccion">
+            <h1>CARRITO DE COMPRAS</h1>
+            <p>Revisa los productos seleccionados antes de proceder al pago seguro.</p>
+        </section>
+
+        <div class="layout-carrito">
+            <div>
+                <table class="tabla-carrito">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio unitario</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="item-carrito-info">
+                                    <img src="img/Productos/Caos creciente/Dorada greninja.jpg" alt="Greninja Dorada">
+                                    <div>
+                                        <strong>Greninja (Hyper Rare Dorada)</strong><br>
+                                        <small>Expansión: Caos Creciente • Estado: NM</small><br>
+                                        <a href="#" style="color: #DC2626; font-size: 0.85rem;">Eliminar</a>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>$1,650.00 MXN</td>
+                            <td>
+                                <div class="control-cantidad">
+                                    <button type="button">-</button>
+                                    <input type="text" value="1" readonly>
+                                    <button type="button">+</button>
+                                </div>
+                            </td>
+                            <td><strong>$1,650.00 MXN</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="item-carrito-info">
+                                    <img src="img/Productos/megaevolucion/ME ETB Gardevoir.jpg" alt="ETB Megaevolución Gardevoir">
+                                    <div>
+                                        <strong>ETB Megaevolución - Gardevoir</strong><br>
+                                        <small>Producto sellado • Idioma: Inglés</small><br>
+                                        <a href="#" style="color: #DC2626; font-size: 0.85rem;">Eliminar</a>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>$1,299.00 MXN</td>
+                            <td>
+                                <div class="control-cantidad">
+                                    <button type="button">-</button>
+                                    <input type="text" value="2" readonly>
+                                    <button type="button">+</button>
+                                </div>
+                            </td>
+                            <td><strong>$2,598.00 MXN</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div style="margin-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+                    <a href="catalogo.html" class="btn-borde">&laquo; Seguir comprando en el catálogo</a>
+                    <button type="button" class="btn-secundario">Vaciar carrito</button>
+                </div>
+            </div>
+
+            <aside class="resumen-carrito">
+                <h3>RESUMEN DE COMPRA</h3>
+
+                <div class="fila-resumen">
+                    <span>Subtotal (3 artículos):</span>
+                    <span>$4,248.00 MXN</span>
+                </div>
+
+                <div class="fila-resumen">
+                    <span>Envío asegurado (Estafeta/DHL):</span>
+                    <span>$150.00 MXN</span>
+                </div>
+
+                <div class="caja-cupon">
+                    <input type="text" placeholder="Código de descuento">
+                    <button type="button" class="btn-secundario">Aplicar</button>
+                </div>
+
+                <div class="fila-total">
+                    <span>TOTAL:</span>
+                    <span>$4,398.00 MXN</span>
+                </div>
+
+                <button type="button" class="btn-primario" style="width: 100%;">PROCEDER AL PAGO</button>
+                <p style="text-align: center; margin-top: 12px; font-size: 0.85rem; color: #52525B;">
+                    Pagos protegidos con Visa, Mastercard, SPEI y PayPal.
+                </p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="grid-footer">
+            <div>
+                <h4>KALOSCARDS</h4>
+                <p>Tu tienda especializada en Pokémon Trading Card Game en México. Autenticidad garantizada y envíos protegidos a todo el país.</p>
+            </div>
+            <div>
+                <h4>ENLACES RÁPIDOS</h4>
+                <ul>
+                    <li><a href="catalogo.html">Catálogo Completo</a></li>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="faq.html">Preguntas Frecuentes</a></li>
+                    <li><a href="contacto.html">Contacto y Soporte</a></li>
+                    <li><a href="politicas.html">Políticas y Condiciones</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>SÍGUENOS Y CONTACTO</h4>
+                <p>Facebook: /KalosCardsMX</p>
+                <p>Instagram: @kaloscards.mx</p>
+                <p>Correo: soporte@kaloscards.mx</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 KalosCards - Todos los derechos reservados.
+        </div>
+    </footer>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
